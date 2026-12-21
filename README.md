@@ -1,24 +1,26 @@
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:7f0000,100:ff0000&height=200&section=header&text=SANJAY%20RAJA&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=MERN%20STACK%20DEVELOPER&descSize=20&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:000000,40:450000,100:ff0000&text=SANJAY%20RAJA&fontSize=55&fontColor=ffffff&fontAlignY=40&desc=MERN%20STACK%20DEVELOPER&descSize=20&descAlignY=60&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=650&lines=Hello!+I'm+Sanjay+Raja+%F0%9F%91%8B;MERN+Stack+Developer;React.js+%7C+Node.js+%7C+Express.js;MongoDB+%7C+JavaScript;Building+Modern+Web+Applications+%F0%9F%9A%80" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1000&color=FF3333&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Sanjay+Raja+%F0%9F%91%8B;MERN+Stack+Developer;BCA+Graduate;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality" />
 
 <br/>
 
 <a href="https://github.com/tbssanjay007-png">
-<img src="https://img.shields.io/badge/GitHub-Follow-ff3333?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-FF0000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/sanjay-s-364a01439/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-ff3333?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/sanjay-s-364a01439">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF0000?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:tbssanjay007@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-ff3333?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-FF0000?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=tbssanjay007-png&label=PROFILE+VIEWS&color=red&style=for-the-badge"/>
 
@@ -26,86 +28,93 @@
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
-
 <h2 align="center">🔴 ABOUT ME</h2>
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350"/>
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="300"/>
 
 </div>
 
-<h3 align="center">Hi, I'm Sanjay Raja 👋</h3>
-
 <p align="center">
-A passionate <b>MERN Stack Developer</b> and BCA Graduate from India.
+Hello! I'm <b>Sanjay Raja</b>, a BCA Graduate and MERN Stack Developer from India.
 </p>
 
 <p align="center">
-I have completed my MERN Stack Development training and enjoy building modern, responsive and user-friendly web applications.
+I have completed MERN Stack Development training and enjoy building modern, responsive and user-friendly web applications.
 </p>
 
-<p align="center">
-🚀 Interested in Full Stack Development<br/>
-💻 Passionate about React and JavaScript<br/>
-🌱 Continuously learning new technologies<br/>
-🎯 Looking for MERN Stack Developer opportunities
-</p>
+<div align="center">
+
+🔴 MERN Stack Developer
+
+🔴 BCA Graduate
+
+🔴 Interested in Full Stack Development
+
+🔴 Building Real-World Projects
+
+🔴 Open to Developer Opportunities
+
+</div>
 
 ---
 
-<!-- ================= SKILLS ================= -->
-
-<h2 align="center">🛠️ TECH STACK & SKILLS</h2>
+<h2 align="center">⚡ TECH STACK & SKILLS</h2>
 
 <h3 align="center">Frontend Development</h3>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap&theme=dark"/>
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap"/>
+
+</div>
 
 <h3 align="center">Backend Development</h3>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,java&theme=dark"/>
-</p>
+<div align="center">
 
-<h3 align="center">Database & Tools</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,java"/>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman&theme=dark"/>
-</p>
+</div>
+
+<h3 align="center">Tools & Technologies</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
+
+</div>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-<table align="center">
+<div align="center">
+
+<table>
 <tr>
 <td width="50%" align="center">
 
 ### 💰 Expense Tracker
 
-A MERN Stack application to manage daily expenses, income and savings.
+A MERN Stack application to manage daily expenses, monthly income and savings.
 
-**Technologies:**
+**Technologies**
 
-React.js | Node.js | Express.js | MongoDB
+React | Node.js | Express.js | MongoDB
 
 </td>
 
 <td width="50%" align="center">
 
-### 📰 Real-Time Fake News Detection
+### 📰 Fake News Detection
 
-A project focused on identifying potentially fake news using machine learning.
+A Machine Learning project designed to identify fake and real news using text classification.
 
-**Technologies:**
+**Technologies**
 
-Python | Machine Learning
+Python | Machine Learning | NLP
 
 </td>
 </tr>
@@ -115,11 +124,11 @@ Python | Machine Learning
 
 ### 🏢 Facility Management System
 
-A QR-based facility and asset management system concept.
+A QR-based facility and asset management system.
 
-**Technologies:**
+**Technologies**
 
-React.js | Node.js | MongoDB
+React | Node.js | MongoDB
 
 </td>
 
@@ -127,91 +136,76 @@ React.js | Node.js | MongoDB
 
 ### 🌐 Personal Portfolio
 
-A personal portfolio to showcase my skills, projects and developer journey.
+A professional portfolio to showcase my skills, projects and developer journey.
 
-**Technologies:**
+**Technologies**
 
-React.js | CSS | JavaScript
+React | CSS | JavaScript
 
 </td>
 </tr>
 </table>
 
----
-
-<!-- ================= EDUCATION ================= -->
-
-<h2 align="center">🎓 EDUCATION & CERTIFICATIONS</h2>
-
-<div align="center">
-
-| Qualification | Details |
-|---|---|
-| 🎓 Degree | Bachelor of Computer Applications (BCA) |
-| 💻 Training | MERN Stack Development |
-| 🏫 Training Institute | Winsor Academy, Coimbatore |
-| 📜 Certification | MERN Stack Development |
-
 </div>
 
 ---
-
-<!-- ================= GITHUB STATS ================= -->
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tbssanjay007-png&show_icons=true&theme=dark&bg_color=0d1117&title_color=ff3333&icon_color=ff3333&text_color=ffffff&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tbssanjay007-png&show_icons=true&theme=dark&bg_color=000000&title_color=ff3333&icon_color=ff3333&text_color=ffffff&border_color=ff3333"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tbssanjay007-png&layout=compact&theme=dark&bg_color=0d1117&title_color=ff3333&text_color=ffffff&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tbssanjay007-png&layout=compact&theme=dark&bg_color=000000&title_color=ff3333&text_color=ffffff&border_color=ff3333"/>
 
 <br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=tbssanjay007-png&theme=dark&background=0d1117&ring=ff3333&fire=ff3333&currStreakLabel=ff3333&hide_border=true"/>
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=tbssanjay007-png&theme=dark&background=000000&ring=ff3333&fire=ff3333&currStreakLabel=ff3333&border=ff3333"/>
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
-<h2 align="center">📬 LET'S CONNECT</h2>
+<div align="center">
 
-<p align="center">
-I'm interested in connecting with developers, recruiters and tech enthusiasts.
-</p>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+---
+
+<h2 align="center">🎯 MY DEVELOPER GOAL</h2>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF3333&center=true&vCenter=true&width=600&lines=Learn+Something+New+Every+Day;Build+Real+World+Applications;Improve+My+Coding+Skills;Become+a+Professional+Full+Stack+Developer"/>
+
+</div>
+
+---
+
+<h2 align="center">📬 CONNECT WITH ME</h2>
 
 <div align="center">
 
 <a href="https://github.com/tbssanjay007-png">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=red"/>
 </a>
 
-<a href="https://www.linkedin.com/in/sanjay-s-364a01439/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/sanjay-s-364a01439">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=red"/>
 </a>
 
 <a href="mailto:tbssanjay007@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=red"/>
 </a>
 
 <br/><br/>
 
-### 💼 Open to MERN Stack Developer Opportunities
+**💻 Building | Learning | Growing | Creating**
 
-</div>
-
----
-
-<!-- ================= FOOTER ================= -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,50:7f0000,100:050505&height=120&section=footer"/>
-
-<h3>⚡ Code. Create. Innovate. Repeat. ⚡</h3>
-
-<b>Thanks for visiting my GitHub Profile ❤️</b>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,50:450000,100:000000&height=120&section=footer"/>
 
 </div>
